@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 13724334,
       "digest": "sha256:0bfaed3c82e2c87e1bb6b9d311dd47b6c418bd6ce597eb2a583bceef683781aa",
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2026-11-16T10:00:08Z",
       "updated_at": "2026-11-16T10:00:09Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 14893086,
       "digest": "sha256:3cc803e62607de70565d1cd79e81254bfdf7d0f9a2594b86271799ffb72dc1c2",
-      "download_count": 155,
+      "download_count": 163,
       "created_at": "2026-11-16T10:00:07Z",
       "updated_at": "2026-11-16T10:00:08Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 426046,
       "digest": "sha256:2b6de3839beaebcd52efc3deec2c28505bc925e404fb078dc9998e17dce3e93b",
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2026-11-16T10:00:10Z",
       "updated_at": "2026-11-16T10:00:10Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller.crds.yaml"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2119,
       "digest": "sha256:82b24d407ffa374dce8876c14d2f21bdc2b6b72470c33096ac8aab46cbbc9c60",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-11-16T10:00:10Z",
       "updated_at": "2026-11-16T10:00:10Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller.deployment.yaml"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 226,
       "digest": "sha256:bbdb15fa475047cc0d5319375d568432d70ef0f2e1f0a988f2d332b22b256db3",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-16T10:00:10Z",
       "updated_at": "2026-11-16T10:00:11Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller.packages.yaml"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3303,
       "digest": "sha256:4ba39e56ccaf4ad043247a7c908c7afc6325f13883256134004c1bd602efbc7d",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-11-16T10:00:11Z",
       "updated_at": "2026-11-16T10:00:11Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller.rbac.yaml"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1138,
       "digest": "sha256:709c055ca4b0b468845988083170e10785f724c8959660ba4b4dcde50983a932",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-11-16T10:00:09Z",
       "updated_at": "2026-11-16T10:00:10Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller_0.17.0_checksums.txt"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 10355,
       "digest": "sha256:1d0e4eb5934ef1d28a40734ad44555ed234f7d65f54cbf2e4b75fda2c14c0146",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-11-16T10:00:09Z",
       "updated_at": "2026-11-16T10:00:10Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller_0.17.0_checksums.txt.sigstore.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1104429,
       "digest": "sha256:a5609b197f6c403ce37a2c46c05a79c23646ce416fe350bd95659b0d9700b5d4",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-16T10:00:08Z",
       "updated_at": "2026-11-16T10:00:09Z",
       "browser_download_url": "https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tofu-controller_0.17.0_sbom.spdx.json"

@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,740 · **Forks**: 209 · **Open issues**: 727 · **Contributors**: 85
+- **Stars**: 1,741 · **Forks**: 209 · **Open issues**: 727 · **Contributors**: 85
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for tf-controller lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:11:41Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:53:53Z._

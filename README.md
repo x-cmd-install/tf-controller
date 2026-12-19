@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.17.0` (2026-11-16)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-18
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,744 · **Forks**: 210 · **Open issues**: 727 · **Contributors**: 85
+- **Stars**: 1,744 · **Forks**: 208 · **Open issues**: 727 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 113 · **Merged PRs**: 713 · **Open PRs**: 30 · **Closed issues**: 595 · **Open issues**: 132 · **Commits**: 2109
+- **Releases**: 113 · **Merged PRs**: 714 · **Open PRs**: 30 · **Closed issues**: 595 · **Open issues**: 132 · **Commits**: 2110
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for tf-controller lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:52Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:56:31Z._

@@ -14,11 +14,11 @@ x install tf-controller
 
 ## Code insight
 
-Total: **88,533** lines of code across **397** files in the top 5 languages.
+Total: **88,567** lines of code across **397** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 44,363 | 3,067 | 6,572 | 261 |
+| Go | 44,397 | 3,074 | 6,577 | 261 |
 | Yaml | 42,978 | 161 | 321 | 129 |
 | Sh | 354 | 93 | 111 | 5 |
 | Protobuf | 276 | 2 | 67 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.17.0` (2026-11-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,744 · **Forks**: 210 · **Open issues**: 727 · **Contributors**: 85
+- **Stars**: 1,747 · **Forks**: 211 · **Open issues**: 727 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 113 · **Merged PRs**: 715 · **Open PRs**: 31 · **Closed issues**: 595 · **Open issues**: 132 · **Commits**: 2111
+- **Releases**: 113 · **Merged PRs**: 716 · **Open PRs**: 30 · **Closed issues**: 596 · **Open issues**: 131 · **Commits**: 2112
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for tf-controller lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:49:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:52:07Z._
